@@ -21,14 +21,14 @@ Here are some links that shows or gives idea of making missile launching device.
 
 **Existing solutions:**
 
-https://c.ndtvimg.com/agni-5-test-ndtv_625x300_1528021620824.jpg
+![agni 5](https://c.ndtvimg.com/agni-5-test-ndtv_625x300_1528021620824.jpg)
 * India successfully test-fired its indigenously developed nuclear capable long range ballistic missile Agni-5 with a strike range of 5,000 km. [5]
 
-https://defpost.com/wp-content/uploads/2018/08/HeliNa-Missile.jpg
+![helina](https://defpost.com/wp-content/uploads/2018/08/HeliNa-Missile.jpg)
 2. HELINA is helicopter launched version known of NAG ATGM, designed and developed indigenously for Indian Army under integrated guided missile development program. It is manufactured by India’s sole missile producer, state-owned Bharat Dynamics ltd. It works on the principle of “fire and forget”. It has operational range upto 7-10km.[7]
 
 3. Brahmos is supersonic cruise missile developed by Brahmos Aerospace, a joint-venture between Russia’s Mashinostroyenia and India’s Defense Research and development organization(DRDO).[9]
-https://www.hindustantimes.com/rf/image_size_960x540/HT/p2/2017/04/21/Pictures/brahmos_129cff6e-2688-11e7-b743-a11580b053fc.jpg
+![brahmos](https://www.hindustantimes.com/rf/image_size_960x540/HT/p2/2017/04/21/Pictures/brahmos_129cff6e-2688-11e7-b743-a11580b053fc.jpg)
 
 **Working principle**
 
@@ -86,7 +86,7 @@ Indian army is looking forward for an automated missile launching tanker. The ta
 > In December 2017 the Indian government scrapped the 500million dollar deal with Israel defense contractor Rafael advanced defense system  ltd for 8356 missiles.
 > DRDO is also working on the 3rd generation ATMG nag, fired from nag missiles carrier (NAMICA).[20]
 
-6 solutions to problems:
+**6 solutions to problems:**
  [21]
 	It’s a remote control tank which is made using 12 volt DC motars , sunboard sheet 5mm thickness , battery of 9V that is rechargeable which can move in any place.[22]
  
